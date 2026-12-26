@@ -1,0 +1,151 @@
+{
+  "slot": "2026-12-26-pm",
+  "asOf": "2026-12-26",
+  "author": "claude",
+  "stance": "신중",
+  "headline": "토요일 휴장 지속, 반도체법 서명 아직 미확정…신중4·중립2 유지",
+  "reason": "이번 22시30분 업데이트는 직전(12/26 09시) 이후 창을 다룬다. 토요일인 오늘 한국·미국·유럽 증시가 모두 휴장이었고 거래가 없어 가격 변동 자체가 없었으며, 주말이라 6개 기관도 신규 자료를 내지 않아 신중4(연준·JPM·BofA·씨티)·중립2(한은·GS) 구도가 그대로 유지된다. 최대 변수인 반도체 수출통제 현대화법은 트럼프 대통령이 12월24일 서명 의사를 재확인한 이후 추가 진전이 보도되지 않았고, 실제 서명 여부는 이번 업데이트 시점까지도 확인되지 않은 채 거부권 미행사 시한(내년 1월1~2일)만 다가온다. 원/달러는 마지막 거래였던 12월24일 종가 1,335.4원에서 휴장으로 변동이 없다.",
+  "points": [
+    "토요일 하루 종일 한·미·유럽 증시 휴장, 거래 자체가 없었음",
+    "반도체 수출통제법, 트럼프 서명 의사 재확인 이후 진전 없이 시한(1/1~2)만 다가옴",
+    "기관 신규 자료 없음(주말)—신중4·중립2 구도 그대로",
+    "원/달러 마지막 종가(12/24) 1,335.4원에서 변동 없이 박스권 유지"
+  ],
+  "isa": "증시 휴장으로 변동 없음. 12/28(월) 재개 때 반도체법 서명 여부·환율(1,330~1,360원 박스권) 확인 필요.",
+  "houses": [
+    {
+      "id": "fed",
+      "tone": "신중",
+      "new": false,
+      "summary": "25bp 인상 전원 찬성 가결, 내년 2회 이상 추가 인상 시그널",
+      "detail": "연준은 12월9일(현지시간) FOMC에서 기준금리를 25bp 올려 4.00~4.25%로 결정했다. 9월 인상과 달리 이번에는 위원 전원이 찬성했고, 점도표는 내년 추가 인상을 2회 이상 시사했다. 워시 의장은 이번에도 명시적 포워드 가이던스를 내지 않았고 향후 경로에 대한 기자들의 질문에 답하지 않았다. CNBC는 트럼프 측근 내털리 하프가 워시를 제외한 이사들에게 금리 인하를 요구하는 이메일을 보냈다고 보도했으나 결정은 그대로 관철됐다. 연방준비제도 홈페이지 접속이 되지 않아 이번에도 원문 대신 보도로 확인했다.",
+      "sources": [
+        {
+          "title": "Fed interest rate decision December 2026: Live updates",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+          "date": "2026-12-09",
+          "access": "보도"
+        },
+        {
+          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+          "date": "2026-12-09",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "bok",
+      "tone": "중립",
+      "new": false,
+      "summary": "잠재성장률 2026~28년 2.4% 추정, 지속성은 불확실",
+      "detail": "한국은행은 12월 2일 이슈노트에서 2021~25년 잠재성장률을 2.3%, 2026~28년은 2.4%로 추정했다. 반도체 수출과 설비투자 확대에 따른 생산성 기여가 반등 요인이라고 설명했다. 다만 AI·반도체 호황이 장기 성장잠재력으로 이어질지는 아직 불확실하며, 투자·기술혁신의 지속과 다른 산업으로의 확산이 필요하다고 봤다. 성장 여건 개선과 지속성의 불확실성을 함께 반영해 중립으로 평가한다.",
+      "sources": [
+        {
+          "title": "[제2026-33호] 우리 경제의 잠재성장률 재추정",
+          "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?depth=200433&menuNo=200433&nttId=11067301&programType=newsData&relate=Y",
+          "date": "2026-12-02",
+          "access": "원문"
+        }
+      ]
+    },
+    {
+      "id": "jpm",
+      "tone": "신중",
+      "new": false,
+      "summary": "로코스-부야스, 2027 S&P500 목표 7700 월가 최저로 하향(12/15)",
+      "detail": "JPM 수석 미국주식 전략가 두브라브코 로코스-부야스는 12월15일 2027년말 S&P500 목표를 8200에서 7700으로 6.1% 낮췄다. 2027년 주당순이익 전망도 430달러에서 415달러로 내렸고, 이 하향분이 목표 하락분의 절반 이상을 차지한다고 밝혔다. 연준의 긴축 기조와 AI 투자 자금조달 여건이 빡빡해질 위험을 근거로 들었고, 고점 대비 20%대 조정 가능성을 배제하지 않는다고 경고했다. 11월9일 마테이카의 '매도 과도, 매수 유지'와 결이 달라지면서 JPM 전체 톤을 신중으로 낮춘다.",
+      "sources": [
+        {
+          "title": "JPMorgan Now Has Wall Street's Lowest S&P 500 Target for 2027",
+          "url": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/",
+          "date": "2026-12-16",
+          "access": "보도"
+        },
+        {
+          "title": "JPMorgan Says the Biggest Risk to Stocks in 2027 Is the Fed",
+          "url": "https://247wallst.com/investing/2026/11/25/jpmorgan-says-the-biggest-risk-to-stocks-in-2027-is-the-fed/",
+          "date": "2026-11-25",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "bofa",
+      "tone": "신중",
+      "new": false,
+      "summary": "12월 FMS: 포지셔닝은 낙관인데 하트넷은 '리스크오프' 유지(12/15)",
+      "detail": "BofA의 12월 글로벌 펀드매니저서베이(12월4~10일, 464억달러 운용 161명 대상)에서 현금비중은 3.5%로 더 낮아졌고 주식 비중확대 응답은 51%(전월 41%)로 늘었다. 응답자들은 AI 버블과 AI 하이퍼스케일러발 신용 이벤트를 최대 꼬리위험으로 꼽았고, 헤지펀드의 롱숏 순노출은 2009년 2월 이후 최저로 떨어졌다. 그럼에도 전략가 마이클 하트넷은 '그래서 우리는 리스크오프를 유지한다'고 썼다. 설문의 광범위한 낙관과 하트넷의 방어적 코멘트가 엇갈리지만, 11월23일 '감시 종료 아니다' 경계론과 같은 맥락이라 신중을 유지한다.",
+      "sources": [
+        {
+          "title": "Global investors stay bullish December despite AI fears, BofA survey shows",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+          "date": "2026-12-15",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "gs",
+      "tone": "중립",
+      "new": false,
+      "summary": "침체 확률 20%로 상향(12/14)…그래도 2027엔 증시 추가상승 전망",
+      "detail": "골드만삭스는 12월14~15일 향후 12개월 미국 경기침체 확률을 15%에서 20%로 올리고 2027년 성장률 전망을 2.3%에서 2.0%로 낮췄다. 금융여건 긴축과 AI 설비투자 둔화 위험을 근거로 들면서도 침체가 기준 시나리오는 아니라고 선을 그었다. 같은 시기 공개한 자체 2027 전망(goldmansachs.com/insights)에서는 S&P500 이익증가율이 36%에서 11%로 둔화돼도 2027년말까지 총수익률 18%를 예상해 증시 상승 기조는 유지했다. 경계심은 높아졌지만 방향성 자체를 꺾지 않아 중립으로 조정한다.",
+      "sources": [
+        {
+          "title": "Goldman Sachs Lowers US 2027 Growth Forecast, Recession Probability Rises to 20%",
+          "url": "https://longbridge.com/en/news/308784826",
+          "date": "2026-12-15",
+          "access": "보도"
+        },
+        {
+          "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows",
+          "url": "https://www.goldmansachs.com/insights/articles/global-stocks-expected-to-rally-in-2027-as-earnings-growth-slows",
+          "date": "2026-12-15",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "tone": "신중",
+      "new": false,
+      "summary": "2027 목표 8300, 월가 평균 밑돌아…'험난한 길' 전망(12월초)",
+      "detail": "씨티 전략가 스콧 크로너트는 12월초 2027년말 S&P500 목표를 8300으로 제시해 당시 수준 대비 약 12% 상승여력을 봤지만, 골드만삭스·모건스탠리(8700)나 도이체방크·제퍼리스(9000)보다 낮고 '험난한 길'이 될 것으로 내다봤다. 2027년 주당순이익은 415달러(전년대비 11% 증가)로 컨센서스를 밑돈다고 봤다. 11월9일 미국주식·글로벌테크 비중을 중립으로 낮춘 거시 판단과 같은 결로, 월가 평균보다 낮은 목표가 그 신중함을 재확인시켜 신중을 유지한다.",
+      "sources": [
+        {
+          "title": "Citigroup Sets 8,300 S&P 500 Target for 2027 as Banks Diverge",
+          "url": "https://primexbt.com/news/citigroup-sets-8300-sp-500-target-for-2027-as-banks-diverge/",
+          "date": "2026-12-05",
+          "access": "보도"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "date": "2026-12-28",
+      "event": "미국 증시 재개(크리스마스 연휴 이후)"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "국내 12월 결산법인 배당락일"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "코스피 올해 마지막 거래일, 연준 12월 FOMC 의사록 공개(한국시간 새벽)"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "국내 증시 휴장"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "반도체 수출통제법 서명 시한(트럼프 서명 의사 표명, 미서명시 거부권 가능성 낮음)"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "코스피 새해 첫 거래일(오전 10시 개장)"
+    }
+  ]
+}
