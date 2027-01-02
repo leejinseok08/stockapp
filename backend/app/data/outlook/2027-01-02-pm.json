@@ -1,0 +1,147 @@
+{
+  "slot": "2027-01-02-pm",
+  "asOf": "2027-01-02",
+  "author": "claude",
+  "stance": "신중",
+  "headline": "새해 연휴·주말 겹쳐 한·미 증시 휴장 지속, 이란·반도체 갈등 새 진전 없어",
+  "reason": "이번 22시30분 업데이트는 오늘(1/2) 09시 이후 상황을 다룬다. 미국은 1/1(금) 신정 휴장에 이어 오늘은 토요일이라 뉴욕증시가 거래되지 않았고, 한국·아시아도 주말이라 코스피·코스닥이 열리지 않아 09시 이후에도 가격 변동이 전혀 없었다. 이란-미국 대치는 트럼프 대통령의 '즉각 공격계획 없음'과 아락치 외무장관의 '전면전 대비' 발언이 맞선 직전 구도에서 양측의 새 발언이 확인되지 않아 그대로 유지된다. 대중 반도체 수출통제법에 대한 중국의 보복도 1/10 희토류 수출규제 유예 만료가 다음 관전포인트로 남아있을 뿐 새 조치는 09시 이후에도 확인되지 않는다. 연말연시 공백이 이어지며 6개 기관 모두 새 자료가 없어 신중4·중립2 구도를 그대로 유지한다.",
+  "points": [
+    "09시 이후에도 미국 신정 휴장·주말 겹쳐 한·미 증시 가격 변동 없음",
+    "이란-미국 대치 구도 변화 없음, 양측 새 발언 확인 안 됨",
+    "중국 반도체 수출통제 보복, 1/10 희토류 수출유예 만료가 다음 관전포인트로 유지",
+    "연말연시 자료 공백 지속, 6개 기관 신중4·중립2 유지"
+  ],
+  "isa": "1/4(월) 개장 전까지는 뉴스 공백 구간, 1/10 중국 희토류 유예 만료·이란 리스크·유가·환율만 주시하며 ISA는 평소대로 적립 대기.",
+  "houses": [
+    {
+      "id": "fed",
+      "tone": "신중",
+      "new": false,
+      "summary": "12월 의사록 매파적…전원 25bp 찬성, 일부 '빅스텝' 거론, 추가인상 시사",
+      "detail": "12월30일(현지시간) 공개된 12월9일 FOMC 의사록에 따르면 위원 전원(12대0)이 기준금리 25bp 인상(4.00~4.25%)에 찬성했다. 일부 위원은 물가가 2% 목표로 뚜렷한 진전을 보이지 않으면 50bp(빅스텝) 인상도 적절할 수 있다는 의견을 냈고, 거의 모든 위원이 추가 인상이 필요하다고 판단했다. 점도표에서는 18명 중 17명이 2027년말 기준금리를 현 범위보다 높게 전망했고, 근원 개인소비지출(PCE) 물가는 2026년말 3.3%로 예상됐다. 일부 위원은 최근 물가 압력이 여러 부문으로 확산됐다고 지적했다. 이 소식에 다우가 5만선 아래로 밀리는 등 매파적 톤이 재확인돼 신중을 유지한다. 이번에도 연방준비제도 홈페이지 접속이 막혀(이 클라우드 환경의 네트워크 제한) 원문 대신 보도로 확인했다.",
+      "sources": [
+        {
+          "title": "Fed Officials Unanimous on December Rate Hike, Signal More Increases Likely",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
+          "date": "2026-12-30",
+          "access": "보도"
+        },
+        {
+          "title": "Fed minutes show almost all officials saw more rate hikes ahead, with a couple open to larger moves",
+          "url": "https://stockanalysis.com/news/fed-minutes-december-2026/",
+          "date": "2026-12-30",
+          "access": "보도"
+        },
+        {
+          "title": "연준 \"금리 더 올린다\"…다우 5만선 붕괴, 새해 첫 장 시험대",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=813986",
+          "date": "2026-12-31",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "bok",
+      "tone": "중립",
+      "new": false,
+      "summary": "2027 운영방향 발표, 인상·인하 문구 없이 '종합판단' 원칙만(12/27)",
+      "detail": "한국은행은 12월23일 금통위에서 의결하고 27일 '2027년 통화신용정책 운영방향'을 공표했다. 기준금리는 물가·성장 흐름과 금융안정 리스크, 대내외 여건을 종합적으로 고려해 결정한다는 원칙만 담았고, 지난해 있던 '추가 인하 여부 및 시기 결정' 같은 구체적 방향 문구는 이번에도 넣지 않아 '추가 인상'을 명시하지 않았다. 2027년 물가 오름세가 목표 2%를 상당 기간 웃돌 것으로 보면서도 방향을 못박지 않아 보도마다 해석이 엇갈린다. 금융중개지원대출의 지방 중소기업 지원 한도를 늘리고, 금융안정은 수도권 주택시장·가계부채를, 환율 쏠림에는 시장안정화 조치와 통화스왑 확충으로 대응하기로 했다. 방향을 걸지 않은 점을 반영해 중립을 유지한다.",
+      "sources": [
+        {
+          "title": "한은, 내년 통화정책 키워드는 '물가·금융안정'…지방 중기 지원 늘린다",
+          "url": "https://news.nate.com/view/20261227n05575",
+          "date": "2026-12-27",
+          "access": "보도"
+        },
+        {
+          "title": "물가 높은데…한은, 내년 금리 운용방향서 '추가 인상' 뺐다",
+          "url": "https://m.news.nate.com/view/20261227n05446",
+          "date": "2026-12-27",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "jpm",
+      "tone": "신중",
+      "new": false,
+      "summary": "로코스-부야스, 2027 S&P500 목표 7700 월가 최저로 하향(12/15)",
+      "detail": "JPM 수석 미국주식 전략가 두브라브코 로코스-부야스는 12월15일 2027년말 S&P500 목표를 8200에서 7700으로 6.1% 낮췄다. 2027년 주당순이익 전망도 430달러에서 415달러로 내렸고, 이 하향분이 목표 하락분의 절반 이상을 차지한다고 밝혔다. 연준의 긴축 기조와 AI 투자 자금조달 여건이 빡빡해질 위험을 근거로 들었고, 고점 대비 20%대 조정 가능성을 배제하지 않는다고 경고했다. 11월9일 마테이카의 '매도 과도, 매수 유지'와 결이 달라지면서 JPM 전체 톤을 신중으로 낮춘다.",
+      "sources": [
+        {
+          "title": "JPMorgan Now Has Wall Street's Lowest S&P 500 Target for 2027",
+          "url": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/",
+          "date": "2026-12-16",
+          "access": "보도"
+        },
+        {
+          "title": "JPMorgan Says the Biggest Risk to Stocks in 2027 Is the Fed",
+          "url": "https://247wallst.com/investing/2026/11/25/jpmorgan-says-the-biggest-risk-to-stocks-in-2027-is-the-fed/",
+          "date": "2026-11-25",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "bofa",
+      "tone": "신중",
+      "new": false,
+      "summary": "12월 FMS: 포지셔닝은 낙관인데 하트넷은 '리스크오프' 유지(12/15)",
+      "detail": "BofA의 12월 글로벌 펀드매니저서베이(12월4~10일, 464억달러 운용 161명 대상)에서 현금비중은 3.5%로 더 낮아졌고 주식 비중확대 응답은 51%(전월 41%)로 늘었다. 응답자들은 AI 버블과 AI 하이퍼스케일러발 신용 이벤트를 최대 꼬리위험으로 꼽았고, 헤지펀드의 롱숏 순노출은 2009년 2월 이후 최저로 떨어졌다. 그럼에도 전략가 마이클 하트넷은 '그래서 우리는 리스크오프를 유지한다'고 썼다. 설문의 광범위한 낙관과 하트넷의 방어적 코멘트가 엇갈리지만, 11월23일 '감시 종료 아니다' 경계론과 같은 맥락이라 신중을 유지한다.",
+      "sources": [
+        {
+          "title": "Global investors stay bullish December despite AI fears, BofA survey shows",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+          "date": "2026-12-15",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "gs",
+      "tone": "중립",
+      "new": false,
+      "summary": "침체 확률 20%로 상향(12/14)…그래도 2027엔 증시 추가상승 전망",
+      "detail": "골드만삭스는 12월14~15일 향후 12개월 미국 경기침체 확률을 15%에서 20%로 올리고 2027년 성장률 전망을 2.3%에서 2.0%로 낮췄다. 금융여건 긴축과 AI 설비투자 둔화 위험을 근거로 들면서도 침체가 기준 시나리오는 아니라고 선을 그었다. 같은 시기 공개한 자체 2027 전망(goldmansachs.com/insights)에서는 S&P500 이익증가율이 36%에서 11%로 둔화돼도 2027년말까지 총수익률 18%를 예상해 증시 상승 기조는 유지했다. 경계심은 높아졌지만 방향성 자체를 꺾지 않아 중립으로 조정한다.",
+      "sources": [
+        {
+          "title": "Goldman Sachs Lowers US 2027 Growth Forecast, Recession Probability Rises to 20%",
+          "url": "https://longbridge.com/en/news/308784826",
+          "date": "2026-12-15",
+          "access": "보도"
+        },
+        {
+          "title": "Global Stocks Are Expected to Rally in 2027 Even as Earnings Growth Slows",
+          "url": "https://www.goldmansachs.com/insights/articles/global-stocks-expected-to-rally-in-2027-as-earnings-growth-slows",
+          "date": "2026-12-15",
+          "access": "보도"
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "tone": "신중",
+      "new": false,
+      "summary": "2027 목표 8300, 월가 평균 밑돌아…'험난한 길' 전망(12월초)",
+      "detail": "씨티 전략가 스콧 크로너트는 12월초 2027년말 S&P500 목표를 8300으로 제시해 당시 수준 대비 약 12% 상승여력을 봤지만, 골드만삭스·모건스탠리(8700)나 도이체방크·제퍼리스(9000)보다 낮고 '험난한 길'이 될 것으로 내다봤다. 2027년 주당순이익은 415달러(전년대비 11% 증가)로 컨센서스를 밑돈다고 봤다. 11월9일 미국주식·글로벌테크 비중을 중립으로 낮춘 거시 판단과 같은 결로, 월가 평균보다 낮은 목표가 그 신중함을 재확인시켜 신중을 유지한다.",
+      "sources": [
+        {
+          "title": "Citigroup Sets 8,300 S&P 500 Target for 2027 as Banks Diverge",
+          "url": "https://primexbt.com/news/citigroup-sets-8300-sp-500-target-for-2027-as-banks-diverge/",
+          "date": "2026-12-05",
+          "access": "보도"
+        }
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "date": "2027-01-04",
+      "event": "코스피·뉴욕증시 새해 첫 거래일, 이란 리스크·금리 반응 주목"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "미국 12월 고용보고서 발표(BLS, 현지시간 08:30 ET)"
+    }
+  ]
+}
